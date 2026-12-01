@@ -33,6 +33,6 @@ Embedded Systems | IoT | Robotics | Edge AI
 🤝 Connect With Me
 
 - GitHub: https://github.com/Bhavesh2766
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/bhavesh-patil-051657337
 
 Learning by building practical electronics projects.
